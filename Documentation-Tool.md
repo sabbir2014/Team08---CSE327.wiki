@@ -18,7 +18,7 @@ Doxygen is a documentation generator and static analysis tool. It is the de fact
 <br>
 
 ### Installation:
-To download Doxygen go to the following link:<br>
+To download Doxygen go to the following link<br>
 Link: https://www.doxygen.nl/download.html<br>
 <br>
 <br>
