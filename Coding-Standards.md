@@ -8,7 +8,7 @@
 
 ---
 
-Variable names should use all lower case letters. Use '\_' as seperators while naming variables. All variables must be prefixed with a leading dollar sign ($).
+Variable names should use all lower case letters. Use '\_' as separators while naming variables. All variables must be prefixed with a leading dollar sign ($).
 
 Example:
 
