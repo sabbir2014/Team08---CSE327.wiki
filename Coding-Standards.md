@@ -199,3 +199,68 @@ try {
     // catch body
 }
 ```
+# Coding Standards: (CSS)
+
+## 1. Formatting
+
+---
+
+### 1.1 Indentations:
+
+---
+
+Rules should be indented in one tab.
+
+Example:
+
+```CSS
+.example {
+               color: #000;
+               font-weight: 600;
+               text-transform: capitalize;
+}
+```
+
+### 1.2 Quotation:
+
+---
+
+Single quotes must be used in all CSS declarations.
+
+Example:
+
+```CSS
+body {
+               height: 100%;
+               overflow: hidden;
+               position: relative;
+               font-family: ‘Kumbh Sans, Sans-serif’;
+               background: url(‘images/background.png’) no-repeat 0 0;
+}
+```
+
+### 1.3 Property Format
+
+---
+
+Each property must be on its own line and indented one level. There should be no space before the colon and one space after. All properties must end with a semicolon.
+
+Example:
+
+```CSS
+.example {
+                background: black;
+                color: #fff;
+}
+
+```
+
+## Naming Convention:
+
+---
+
+All ids, classes and attributes must be lowercase with hyphens used for separation.
+
+Example:
+
+> .dataset-list { }
