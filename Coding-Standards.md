@@ -2,7 +2,7 @@
 
 ## 1. Naming Conventions:
 
----
+
 
 ### 1.1 Variable Name:
 
@@ -203,7 +203,7 @@ try {
 
 ## 1. Formatting
 
----
+
 
 ### 1.1 Indentations:
 
@@ -257,7 +257,7 @@ Example:
 
 ## Naming Convention:
 
----
+
 
 All ids, classes and attributes must be lowercase with hyphens used for separation.
 
