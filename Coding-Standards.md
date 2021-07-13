@@ -75,6 +75,15 @@ class ClassName
     private $product_name = null;
 }
 ```
+### 1.6 Package and Module names:
+
+---
+
+Package and module names should be concise and must be in lower case. Use '\_' as separators if needed.
+
+Example:
+
+> package_name.
 
 ## 2. Control Structures:
 
