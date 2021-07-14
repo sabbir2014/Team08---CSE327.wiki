@@ -291,7 +291,7 @@ Example:
 <a href="http://www.northsouth.edu/>Visit our NSU website</a>
 ```
 
-- 3. Attribute’s values must be in double or single quoted form.
+- Attribute’s values must be in double or single quoted form.
 
 Example:
 
