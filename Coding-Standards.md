@@ -199,6 +199,10 @@ try {
     // catch body
 }
 ```
+
+## 3. Indentation:
+
+Code must follow an indent of 4 spaces and must not use tabs for indenting.
 # Coding Standards: (CSS)
 
 ## 1. Formatting
@@ -271,7 +275,7 @@ Example:
 
 ---
 
-- Elements name should not be a mixture of uppercase and lowercase letters. It should follow only uppercase letters.
+- Elements name should not be a mixture of uppercase and lowercase letters. It should follow only lowercase letters.
 
 Example:
 
