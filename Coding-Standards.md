@@ -264,3 +264,68 @@ All ids, classes and attributes must be lowercase with hyphens used for separati
 Example:
 
 > .dataset-list { }
+
+# Coding Standard: (HTML)
+
+## Styling and Coding Conventions:
+
+---
+
+- Elements name should not be a mixture of uppercase and lowercase letters. It should follow only uppercase letters.
+
+Example:
+
+```HTML
+<body>
+    <p>
+    North South University is a private educational institution. It follows a lot of guidelines.
+    </p>
+</body>
+```
+
+- Attributes and tags need to be in lowercase form.
+
+Example:
+
+```HTML
+<a href="http://www.northsouth.edu/>Visit our NSU website</a>
+```
+
+- 3. Attribute’s values must be in double or single quoted form.
+
+Example:
+
+```Html
+ <input type="text">
+```
+
+- Close the elements.
+
+Example:
+
+```Html
+<body>
+    <p>
+    North South University is a private educational institution. It follows a lot of guidelines.
+     </p>
+</body>
+
+```
+
+- Declaration of the document type at the top is a must.
+
+Example:
+
+```HTML
+ <!DOCTYPE html>
+```
+
+- Should follow the rule of giving a title. Title makes it easier to search or browse.
+
+Example:
+
+```html
+<title>North South University</title>
+```
+
+- For a convenience, must avoid writing long lines and make it easier to read.
