@@ -25,13 +25,13 @@ End Time: 11.00 pm
 | Use case diagram                                | MH, LI, IJ               | 04/08/2021 |
 | Use case details                                | MH, LI                   | 04/08/2021 |
 | Database schema                                 | SH, FS                   | 04/08/2021 |
-| Create a draft UI design for "Homepage"         | LI                       | 04/08/2021 |
-| Create a draft UI design for "Category Sidebar" | FS                       | 04/08/2021 |
+| Create a draft UI design for "Homepage"         | SH                       | 04/08/2021 |
+| Create a draft UI design for "Category Item list" | FS                       | 04/08/2021 |
 | Create a draft UI design for "Wish List"        | MH                       | 04/08/2021 |
-| Create a draft UI design for "Shopping Cart"    | SH                       | 04/08/2021 |
+| Create a draft UI design for "Shopping Cart"    | LI                       | 04/08/2021 |
 | Create a draft UI design for "Shipping Details" | MH                       | 04/08/2021 |
 | Create a draft UI design for "Return Policy"    | MH                       | 04/08/2021 |
 | Create a draft UI design for "Payment Options"  | FS                       | 04/08/2021 |
-| Create a draft UI design for "Check Out"        | SH                       | 04/08/2021 |
+| Create a draft UI design for "Check Out"        | LI                       | 04/08/2021 |
 | Create a draft UI design for "Registration"     | SH                       | 04/08/2021 |
-| Create a draft UI design for "Log In"           | FS                       | 04/08/2021 |
+| Create a draft UI design for "Log In"           | IJ                       | 04/08/2021 |
