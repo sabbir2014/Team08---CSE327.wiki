@@ -30,8 +30,8 @@ End Time: 11.00 pm
 | Create a draft UI design for "Wish List"        | MH                       | 04/08/2021 |
 | Create a draft UI design for "Shopping Cart"    | LI                       | 04/08/2021 |
 | Create a draft UI design for "Shipping Details" | MH                       | 04/08/2021 |
-| Create a draft UI design for "Return Policy"    | SH                       | 04/08/2021 |
+| Create a draft UI design for "Return Policy"    | IJ                       | 04/08/2021 |
 | Create a draft UI design for "Payment Options"  | FS                       | 04/08/2021 |
 | Create a draft UI design for "Check Out"        | LI                       | 04/08/2021 |
-| Create a draft UI design for "Registration"     | IJ                       | 04/08/2021 |
+| Create a draft UI design for "Sign Up"     | SH                       | 04/08/2021 |
 | Create a draft UI design for "Log In"           | IJ                       | 04/08/2021 |
